@@ -1,0 +1,595 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : int4_2lane
+Version: V-2023.12-SP5
+Date   : Thu Nov 26 23:00:55 2026
+****************************************
+
+Operating Conditions: NOMIN25   Library: tc240c
+Wire Load Model Mode: top
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U181/Z (COND1XL)                         0.13       4.49 f
+  U182/Z (CANR1XL)                         0.11       4.60 r
+  U183/Z (COND1XL)                         0.13       4.73 f
+  U184/Z (CANR1XL)                         0.14       4.87 r
+  U185/Z (CND2IX1)                         0.15       5.02 r
+  U186/Z (CIVX2)                           0.05       5.07 f
+  U66/Z (CNR2X1)                           0.11       5.18 r
+  U208/Z (CIVX2)                           0.07       5.25 f
+  U210/Z (CNR2X1)                          0.10       5.35 r
+  U74/Z (CIVXL)                            0.08       5.43 f
+  U211/Z (CANR2X1)                         0.10       5.53 r
+  U70/Z (CMXI2XL)                          0.10       5.62 f
+  accumulator_reg[31]/D (CFD1QXL)          0.00       5.62 f
+  data arrival time                                   5.62
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[31]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.27       9.73
+  data required time                                  9.73
+  -----------------------------------------------------------
+  data required time                                  9.73
+  data arrival time                                  -5.62
+  -----------------------------------------------------------
+  slack (MET)                                         4.10
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U181/Z (COND1XL)                         0.13       4.49 f
+  U182/Z (CANR1XL)                         0.11       4.60 r
+  U183/Z (COND1XL)                         0.13       4.73 f
+  U184/Z (CANR1XL)                         0.14       4.87 r
+  U185/Z (CND2IX1)                         0.15       5.02 r
+  U186/Z (CIVX2)                           0.05       5.07 f
+  U66/Z (CNR2X1)                           0.11       5.18 r
+  U208/Z (CIVX2)                           0.07       5.25 f
+  U75/Z (CANR2XL)                          0.12       5.36 r
+  U73/Z (CMXI2XL)                          0.10       5.47 f
+  accumulator_reg[30]/D (CFD1QXL)          0.00       5.47 f
+  data arrival time                                   5.47
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[30]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.27       9.73
+  data required time                                  9.73
+  -----------------------------------------------------------
+  data required time                                  9.73
+  data arrival time                                  -5.47
+  -----------------------------------------------------------
+  slack (MET)                                         4.26
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[29]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U181/Z (COND1XL)                         0.13       4.49 f
+  U182/Z (CANR1XL)                         0.11       4.60 r
+  U183/Z (COND1XL)                         0.13       4.73 f
+  U184/Z (CANR1XL)                         0.14       4.87 r
+  U77/Z (CNR2XL)                           0.12       4.99 f
+  U65/Z (CENX1)                            0.14       5.13 f
+  U279/Z (CNR2XL)                          0.08       5.21 r
+  accumulator_reg[29]/D (CFD1QXL)          0.00       5.21 r
+  data arrival time                                   5.21
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[29]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.23       9.77
+  data required time                                  9.77
+  -----------------------------------------------------------
+  data required time                                  9.77
+  data arrival time                                  -5.21
+  -----------------------------------------------------------
+  slack (MET)                                         4.56
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[28]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U181/Z (COND1XL)                         0.13       4.49 f
+  U182/Z (CANR1XL)                         0.11       4.60 r
+  U183/Z (COND1XL)                         0.13       4.73 f
+  U277/Z (COND1XL)                         0.12       4.85 r
+  U61/Z (CENX1)                            0.18       5.02 r
+  U278/Z (CNR2XL)                          0.07       5.09 f
+  accumulator_reg[28]/D (CFD1QXL)          0.00       5.09 f
+  data arrival time                                   5.09
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[28]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.27       9.73
+  data required time                                  9.73
+  -----------------------------------------------------------
+  data required time                                  9.73
+  data arrival time                                  -5.09
+  -----------------------------------------------------------
+  slack (MET)                                         4.64
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[27]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U181/Z (COND1XL)                         0.13       4.49 f
+  U182/Z (CANR1XL)                         0.11       4.60 r
+  U275/Z (CANR1XL)                         0.14       4.74 f
+  U69/Z (CENX1)                            0.15       4.89 f
+  U276/Z (CNR2XL)                          0.08       4.97 r
+  accumulator_reg[27]/D (CFD1QXL)          0.00       4.97 r
+  data arrival time                                   4.97
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[27]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.23       9.77
+  data required time                                  9.77
+  -----------------------------------------------------------
+  data required time                                  9.77
+  data arrival time                                  -4.97
+  -----------------------------------------------------------
+  slack (MET)                                         4.80
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[26]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U181/Z (COND1XL)                         0.13       4.49 f
+  U273/Z (COND1XL)                         0.09       4.58 r
+  U78/Z (CEOXL)                            0.20       4.77 r
+  U274/Z (CNR2XL)                          0.08       4.85 f
+  accumulator_reg[26]/D (CFD1QXL)          0.00       4.85 f
+  data arrival time                                   4.85
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[26]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.27       9.73
+  data required time                                  9.73
+  -----------------------------------------------------------
+  data required time                                  9.73
+  data arrival time                                  -4.85
+  -----------------------------------------------------------
+  slack (MET)                                         4.88
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[25]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U180/Z (CANR1XL)                         0.11       4.36 r
+  U271/Z (CANR1XL)                         0.14       4.50 f
+  U62/Z (CENX1)                            0.15       4.65 f
+  U272/Z (CNR2XL)                          0.08       4.73 r
+  accumulator_reg[25]/D (CFD1QXL)          0.00       4.73 r
+  data arrival time                                   4.73
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[25]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.23       9.77
+  data required time                                  9.77
+  -----------------------------------------------------------
+  data required time                                  9.77
+  data arrival time                                  -4.73
+  -----------------------------------------------------------
+  slack (MET)                                         5.04
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[24]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U179/Z (COND1XL)                         0.13       4.25 f
+  U269/Z (COND1XL)                         0.09       4.34 r
+  U79/Z (CEOXL)                            0.20       4.53 r
+  U270/Z (CNR2XL)                          0.08       4.61 f
+  accumulator_reg[24]/D (CFD1QXL)          0.00       4.61 f
+  data arrival time                                   4.61
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[24]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.27       9.73
+  data required time                                  9.73
+  -----------------------------------------------------------
+  data required time                                  9.73
+  data arrival time                                  -4.61
+  -----------------------------------------------------------
+  slack (MET)                                         5.12
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[23]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U178/Z (CANR1XL)                         0.11       4.12 r
+  U267/Z (CANR1XL)                         0.14       4.26 f
+  U63/Z (CENX1)                            0.15       4.41 f
+  U268/Z (CNR2XL)                          0.08       4.49 r
+  accumulator_reg[23]/D (CFD1QXL)          0.00       4.49 r
+  data arrival time                                   4.49
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[23]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.23       9.77
+  data required time                                  9.77
+  -----------------------------------------------------------
+  data required time                                  9.77
+  data arrival time                                  -4.49
+  -----------------------------------------------------------
+  slack (MET)                                         5.28
+
+
+  Startpoint: accumulator_reg[0]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: accumulator_reg[22]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  accumulator_reg[0]/CP (CFD1QXL)          0.00       0.00 r
+  accumulator_reg[0]/Q (CFD1QXL)           0.38       0.38 f
+  U162/Z (CND2X1)                          0.09       0.47 r
+  U111/Z (CANR5CXL)                        0.19       0.66 f
+  intadd_1/U7/CO (CFA1XL)                  0.32       0.98 f
+  intadd_1/U6/CO (CFA1XL)                  0.34       1.32 f
+  intadd_1/U5/CO (CFA1X1)                  0.26       1.58 f
+  intadd_1/U4/CO (CFA1X1)                  0.25       1.83 f
+  intadd_1/U3/CO (CFA1X1)                  0.25       2.08 f
+  intadd_1/U2/CO (CFA1X1)                  0.23       2.32 f
+  U164/Z (CANR1XL)                         0.13       2.44 r
+  U165/Z (COND1XL)                         0.13       2.57 f
+  U166/Z (CANR1XL)                         0.11       2.68 r
+  U167/Z (COND1XL)                         0.13       2.81 f
+  U168/Z (CANR1XL)                         0.11       2.92 r
+  U169/Z (COND1XL)                         0.13       3.05 f
+  U170/Z (CANR1XL)                         0.11       3.16 r
+  U171/Z (COND1XL)                         0.13       3.29 f
+  U172/Z (CANR1XL)                         0.11       3.40 r
+  U173/Z (COND1XL)                         0.13       3.53 f
+  U174/Z (CANR1XL)                         0.11       3.64 r
+  U175/Z (COND1XL)                         0.13       3.77 f
+  U176/Z (CANR1XL)                         0.11       3.88 r
+  U177/Z (COND1XL)                         0.13       4.01 f
+  U265/Z (COND1XL)                         0.09       4.10 r
+  U80/Z (CEOXL)                            0.20       4.29 r
+  U266/Z (CNR2XL)                          0.08       4.38 f
+  accumulator_reg[22]/D (CFD1QXL)          0.00       4.38 f
+  data arrival time                                   4.38
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  accumulator_reg[22]/CP (CFD1QXL)         0.00      10.00 r
+  library setup time                      -0.27       9.73
+  data required time                                  9.73
+  -----------------------------------------------------------
+  data required time                                  9.73
+  data arrival time                                  -4.38
+  -----------------------------------------------------------
+  slack (MET)                                         5.36
+
+
+1

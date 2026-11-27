@@ -1,0 +1,68 @@
+$date
+	Thu Nov 26 16:03:49 2026
+$end
+$version
+	GTKWave Analyzer v3.3.118 (w)1999-2023 BSI
+$end
+$timescale
+	1ps
+$end
+$scope module int4_2lane_tb $end
+$var reg 4 # A1[3:0] $end
+$var wire 32 & accumulator[31:0] $end
+$var reg 4 $ B0[3:0] $end
+$var reg 4 " A0[3:0] $end
+$var reg 4 % B1[3:0] $end
+$var wire 9 ) tot_sum[8:0] $end
+$var wire 32 * tot_sum_ext[31:0] $end
+$var reg 1 ( rst $end
+$var reg 1 ' clk $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx *
+0'
+b0 "
+b0 #
+bx &
+1(
+bx )
+b0 %
+b0 $
+$end
+#5000
+b0 &
+b0 *
+1'
+b0 )
+#10000
+b11 "
+b101 $
+b1110 #
+0'
+0(
+b1000 %
+#15000
+1'
+#20000
+0'
+b1010 $
+b1011 "
+b111 #
+#25000
+b11111 )
+b11111 *
+1'
+#30000
+0'
+#35000
+1'
+b11111111111111111111111111100110 *
+b11111 &
+b111100110 )
+#40000
+0'
+#45000
+1'
+b101 &
